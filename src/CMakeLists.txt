@@ -1,4 +1,4 @@
-find_package(Boost COMPONENTS thread system filesystem)
+find_package(Boost COMPONENTS thread filesystem)
 
 rock_library(plugin_manager
     SOURCES PluginManager.cpp
@@ -13,7 +13,6 @@ rock_library(plugin_manager
     DEPS_CMAKE Glog 
     DEPS_TARGET
         Boost::filesystem
-        Boost::system
         Boost::thread
 )
 

@@ -1,4 +1,4 @@
-find_package(Boost COMPONENTS thread system filesystem)
+find_package(Boost COMPONENTS thread filesystem)
 
 rock_library(plugin_manager_test_plugins
             SOURCES plugin_loader_data/FloatPlugin.cpp
